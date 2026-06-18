@@ -1,4 +1,4 @@
-import resumeFile from "../assets/resume.pdf";
+import resumeFile from "../assets/SuthagarElumalai_TechnicalManager.pdf";
 
 export default function ContactResume({ darkMode }) {
   const contactInfo = [
